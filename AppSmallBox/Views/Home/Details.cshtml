@@ -1,0 +1,35 @@
+﻿@model AppSmallBox.Models.Cliente
+
+<h1>Detalles del Cliente</h1>
+
+<div>
+    <hr />
+
+    <dl class="row">
+
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Nombre</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+
+        <dt class="col-sm-3">Paquete</dt>
+        <dd class="col-sm-9">@Model.Paquete</dd>
+
+        <dt class="col-sm-3">Precio</dt>
+        <dd class="col-sm-9">@Model.Precio</dd>
+
+        <dt class="col-sm-3">Departamento</dt>
+        <dd class="col-sm-9">@Model.Departamento</dd>
+
+        <dt class="col-sm-3">Envio</dt>
+        <dd class="col-sm-9">@Model.Envio</dd>
+
+        <dt class="col-sm-3">Fecha Envío</dt>
+        <dd class="col-sm-9">@Model.FechaEnvio</dd>
+
+    </dl>
+
+</div>
+
+<a asp-action="Index" class="btn btn-primary">Volver</a>
